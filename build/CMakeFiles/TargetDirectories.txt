@@ -1,0 +1,4 @@
+/home/kali/Programacion_Avanzada/Proyecto_Final/ChatEmpresarial/build/CMakeFiles/servidor_app.dir
+/home/kali/Programacion_Avanzada/Proyecto_Final/ChatEmpresarial/build/CMakeFiles/cliente_app.dir
+/home/kali/Programacion_Avanzada/Proyecto_Final/ChatEmpresarial/build/CMakeFiles/edit_cache.dir
+/home/kali/Programacion_Avanzada/Proyecto_Final/ChatEmpresarial/build/CMakeFiles/rebuild_cache.dir

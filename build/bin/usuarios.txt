@@ -1,0 +1,7 @@
+999,admin123,Director,CEO,admin
+101,pass123,Alice,IT,estandar
+102,pass123,Bob,QA,estandar
+103,pass123,Alejandro,BaseDeDatos,estandar
+104,password,Barbara,IT,estandar
+105,linda,Daniela,BaseDeDatos,estandar
+106,bonita,veronica,QA,estandar

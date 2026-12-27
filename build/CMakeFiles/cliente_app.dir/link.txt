@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cliente_app.dir/link.d CMakeFiles/cliente_app.dir/src/main_cliente.cpp.o CMakeFiles/cliente_app.dir/src/Cliente.cpp.o CMakeFiles/cliente_app.dir/src/Mensaje.cpp.o -o bin/cliente_app

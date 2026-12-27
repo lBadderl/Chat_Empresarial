@@ -1,0 +1,50 @@
+SISTEMA|Login exitoso: ID 101
+SISTEMA|Login exitoso: ID 999
+SISTEMA|Login exitoso: ID 104
+MENSAJE|104 -> 101:Ubyn nyvpr
+MENSAJE|101 -> 104:ubyn oneonen
+MENSAJE|104 -> 999:ubyn wrsr
+SISTEMA|Desconexion: ID 999
+SISTEMA|||Login exitoso: ID 105
+SISTEMA|||Login exitoso: ID 999
+SISTEMA|||Login exitoso: ID 106
+MENSAJE|||105 a 999::ubyn
+MENSAJE|||105 a 106::ohranf gneqrf
+SISTEMA|||Desconexion: ID 106
+SISTEMA|||Desconexion: ID 999
+SISTEMA|||Desconexion: ID 105
+SISTEMA|||Login exitoso: ID 101
+SISTEMA|||Login exitoso: ID 102
+SISTEMA|||Desconexion: ID 101
+SISTEMA|||Login exitoso: ID 999
+SISTEMA|||Login exitoso: ID 102
+SISTEMA|||Desconexion: ID 102
+SISTEMA|||Login exitoso: ID 999
+SISTEMA|||Desconexion: ID 999
+SISTEMA|||Login exitoso: ID 101
+SISTEMA|||Desconexion: ID 999
+SISTEMA|||Desconexion: ID 101
+SISTEMA|||Desconexion: ID 102
+SISTEMA|||Login exitoso: ID 101
+SISTEMA|||Login exitoso: ID 999
+SISTEMA|||Login exitoso: ID 102
+MENSAJE|||101 a 102::ubyn obo, arprfvgb ha snibe
+MENSAJE|||102 a 101::fv qvzr nyvpr
+SISTEMA|||Desconexion: ID 102
+SISTEMA|||Login exitoso: ID 101
+SISTEMA|||Login exitoso: ID 102
+SISTEMA|||Login exitoso: ID 999
+MENSAJE|||101 a 102::ubyn obo
+MENSAJE|||102 a 101::ubyn nyvpr
+SISTEMA|||Desconexion: ID 999
+SISTEMA|||Desconexion: ID 102
+SISTEMA|||Desconexion: ID 101
+SISTEMA|||Login exitoso: ID 101
+SISTEMA|||Login exitoso: ID 102
+MENSAJE|||101 a 102::ubyn obo
+MENSAJE|||102 a 101::ubyn nyvpr
+MENSAJE|||101 a 102::pbzb rfgnf?, ragertnfgr ry ceblrpgb dhr znaqb ry wrsr?
+SISTEMA|||Login exitoso: ID 999
+SISTEMA|||Desconexion: ID 999
+SISTEMA|||Desconexion: ID 102
+SISTEMA|||Desconexion: ID 101
